@@ -18,6 +18,7 @@ function ProjectTimelineElement(props) {
     end,
     publicUrl,
     moreInfoUrl,
+    mediaUrl,
     stack,
     additionalTags,
     isAwarded,
@@ -64,6 +65,22 @@ function ProjectTimelineElement(props) {
   }
 
   const stackHtml = stack ? <StackIcons stack={stack} /> : null;
+
+  // Optional demo media (gif/image), e.g. an iOS screen-recording.
+  const mediaHtml = mediaUrl ? (
+    <img
+      src={mediaUrl}
+      alt={`${title} demo`}
+      loading="lazy"
+      style={{
+        display: "block",
+        maxWidth: "100%",
+        maxHeight: "420px",
+        margin: "12px auto",
+        borderRadius: "10px",
+      }}
+    />
+  ) : null;
   
   const iconStyle = isAwarded
     ? { background: prizeColor, color: "#fff" }
@@ -88,6 +105,7 @@ function ProjectTimelineElement(props) {
       <h3 className="vertical-timeline-element-title">{title}</h3>
       <h4 className="vertical-timeline-element-subtitle">{subtitle}</h4>
       <p>{prettifyDescription(description)}</p>
+      {mediaHtml}
       {additionalTagsHtml}
       <br />
       {buttonsHtml}

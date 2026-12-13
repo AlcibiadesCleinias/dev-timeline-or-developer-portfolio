@@ -50,6 +50,9 @@ def serialize_project(props: dict, page_url: str) -> Optional[dict]:
     # Notion URL
     more_info_url = _get_url(props, "notionUrl") or page_url
 
+    # Optional demo media (gif/image) — "Media Url" rich_text or url property
+    media_url = _get_url(props, "Media Url") or _get_rich_text(props, "Media Url")
+
     # Awards as comma-joined string
     awards = ", ".join(awards_raw) if awards_raw else None
 
@@ -62,6 +65,7 @@ def serialize_project(props: dict, page_url: str) -> Optional[dict]:
         "additionalTags": additional_tags,
         "publicUrl": public_url,
         "moreInfoUrl": more_info_url,
+        "mediaUrl": media_url,
         "awards": awards,
     }
 

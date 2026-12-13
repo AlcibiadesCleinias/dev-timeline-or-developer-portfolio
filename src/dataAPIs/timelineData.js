@@ -46,6 +46,7 @@ export function timelineDataSorted() {
       additionalTags: entity.additionalTags ?? null,
       publicUrl: entity.publicUrl,
       moreInfoUrl: entity.moreInfoUrl,
+      mediaUrl: entity.mediaUrl ?? null,
       isAwarded,
     };
   });
