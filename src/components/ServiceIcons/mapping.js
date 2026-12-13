@@ -63,6 +63,7 @@ export const serviceNameToIcon = {
   Rust: <RustIcon />,
   "Rust Smart Contract": <RustIcon />,
   madeWithAI: <MadeWithAIIcon />,
+  "Built by AI": <MadeWithAIIcon />,
   "Solidity Smart Contract": <SolidityIcon />,
   Solidity: <SolidityIcon />,
   TelegramBot: <TelegramIcon />,
