@@ -1,4 +1,5 @@
 import {
+  AndroidIcon,
   BitbucketIcon,
   BLockchainIcon,
   CeleryIcon,
@@ -63,6 +64,8 @@ export const serviceNameToIcon = {
   Rust: <RustIcon />,
   "Rust Smart Contract": <RustIcon />,
   madeWithAI: <MadeWithAIIcon />,
+  "Built by AI": <MadeWithAIIcon />,
+  "Android App": <AndroidIcon />,
   "Solidity Smart Contract": <SolidityIcon />,
   Solidity: <SolidityIcon />,
   TelegramBot: <TelegramIcon />,
